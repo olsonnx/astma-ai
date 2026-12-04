@@ -1,6 +1,6 @@
 # Windows setup and project notes
 
-Personal AI Newsroom turns recordings, PDFs and webpages into a Polish radio draft with references to the original material. A local Streamlit screen combines sources for one story. The command-line tool remains available for a single recording. Both use Faster Whisper Small in CPU INT8 mode and Qwen3 4B through a loopback-only Ollama service.
+Astma AI turns recordings, PDFs and webpages into a Polish radio draft with references to the original material. A local Streamlit screen combines sources for one story. The command-line tool remains available for a single recording. Both use Faster Whisper Small in CPU INT8 mode and Qwen3 4B through a loopback-only Ollama service.
 
 ## 1. Check the Windows environment
 
@@ -59,7 +59,7 @@ With Ollama running, start the story screen from this workspace:
 .\.venv\Scripts\python.exe -m streamlit run newsroom_app.py
 ```
 
-Open [Personal AI Newsroom](http://127.0.0.1:8501). Enter a working title, drop in one or more recordings or PDFs, and paste website URLs one per line. Use **Wklej tekst ze źródła** for an excerpt from a page that cannot be read automatically. The optional editorial angle helps prioritize material. Click **Przygotuj szkic**.
+Open [Astma AI](http://127.0.0.1:8501). Enter a working title, drop in one or more recordings or PDFs, and paste website URLs one per line. Use **Wklej tekst ze źródła** for an excerpt from a page that cannot be read automatically. The optional editorial angle helps prioritize material. Click **Przygotuj szkic**.
 
 - Audio evidence opens a player at the cited time. PDF evidence shows the page and lets you download the original. Web evidence shows the numbered paragraph saved during import and links back to the original URL.
 - The screen shows possible discrepancies alongside the original passages. It checks that both values can be found in different sources before flagging a discrepancy, then leaves passages containing those disputed values out of the drafting prompt. Detection can miss discrepancies, especially in material omitted by excerpt selection.

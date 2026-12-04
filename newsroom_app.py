@@ -94,8 +94,9 @@ def render_result(folder, story, result):
     st.code(str(folder), language=None)
 
 
-st.set_page_config(page_title="Personal AI Newsroom", layout="wide")
-st.title("Personal AI Newsroom")
+st.set_page_config(page_title="Astma AI", layout="wide")
+st.title("Astma AI")
+st.caption("Automatyczny System Transkrypcji i Montażu Audio")
 st.write("Zbierz źródła jednego tematu i przygotuj szkic do weryfikacji.")
 submitted, title, angle, uploads, urls, pasted, pasted_url = intake_form()
 

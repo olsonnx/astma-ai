@@ -1,4 +1,6 @@
-# Personal AI Newsroom
+# Astma AI
+
+**Automatyczny System Transkrypcji i Montażu Audio**
 
 > **WIP · prototyp w aktywnym rozwoju.** Szkice wymagają weryfikacji redakcyjnej przed emisją.
 

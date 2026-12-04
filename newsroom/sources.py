@@ -32,7 +32,7 @@ class WebRedirects(HTTPRedirectHandler):
 
 def page_text(url):
     url = web_url(url)
-    request = Request(url, headers={"User-Agent": "PersonalAI Newsroom/1.0", "Accept": "text/html"})
+    request = Request(url, headers={"User-Agent": "AstmaAI/1.0", "Accept": "text/html"})
     with build_opener(WebRedirects()).open(request, timeout=15) as response:
         if response.headers.get_content_type() not in {"text/html", "application/xhtml+xml", "text/plain"}:
             raise ValueError("Adres nie prowadzi do strony tekstowej. Plik PDF dodaj jako załącznik.")
