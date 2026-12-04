@@ -1,0 +1,10 @@
+.venv/
+.uv-cache/
+.models/
+.runtime/
+runs/
+__pycache__/
+/example_news/
+.env
+.env.*
+/.streamlit/secrets.toml
